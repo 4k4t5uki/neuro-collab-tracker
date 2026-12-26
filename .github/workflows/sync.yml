@@ -1,0 +1,82 @@
+name: Sync Neuro & Evil Collabs
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # every 30 min (GitHub may delay scheduled runs by a few minutes)
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["web/**", ".github/workflows/sync.yml"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+# Never run two syncs at once (avoids conflicting DB commits/pushes)
+concurrency:
+  group: collab-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run sync
+        env:
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+          WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
+          CUSTOM_SCHEDULE_URL: ${{ secrets.CUSTOM_SCHEDULE_URL }}
+        run: python sync.py
+
+      - name: Commit updated database and reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add collab_tracker.db data/
+          git diff --staged --quiet || git commit -m "chore: update collab tracker data"
+          git push
+
+  # Publishes the dashboard + calendar feeds to GitHub Pages:
+  #   https://<user>.github.io/<repo>/                 (live dashboard, installable as an app)
+  #   https://<user>.github.io/<repo>/data/upcoming.ics (subscribe in Google/Apple/Outlook Calendar)
+  # One-time setup: repo Settings -> Pages -> Source: "GitHub Actions"
+  deploy:
+    needs: sync
+    if: always() && (needs.sync.result == 'success' || needs.sync.result == 'skipped')
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # include the data commit pushed by the sync job
+
+      - name: Build site
+        run: |
+          mkdir -p _site
+          cp -r web/. _site/
+          cp -r data _site/data
+          touch _site/.nojekyll
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4

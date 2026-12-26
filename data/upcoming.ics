@@ -1,0 +1,45 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//neuro-collab-tracker//Neuro & Evil Collabs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuro & Evil - Collabs
+X-WR-CALDESC:Upcoming\, live\, and recent (30-day) Neuro-sama & Evil Neuro 
+ collabs with a 15-minute reminder.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:b6969ee2eae29b26@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261212T184516Z
+DTEND:20261212T214516Z
+SUMMARY:Neuro-sama × Zentreya\, Crelly\, Kumi
+DESCRIPTION:minecraft ancient city marathon w/ @zentreya @kumi @crelly | !j
+ inglejam\nPartners: Zentreya\, Crelly\, Kumi\nStatus: completed\nVOD: http
+ s://www.twitch.tv/videos/2956855451
+URL:https://www.twitch.tv/videos/2956855451
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:078307d4ebb92c84@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261213T184541Z
+DTEND:20261213T214541Z
+SUMMARY:Neuro-sama × Zentreya\, Crelly\, Kumi
+DESCRIPTION:minecraft marathon DAY TWO - WITHER w/ @crelly @kumi @zentreya\
+ nPartners: Zentreya\, Crelly\, Kumi\nStatus: completed\nVOD: https://www.t
+ witch.tv/videos/2957867846
+URL:https://www.twitch.tv/videos/2957867846
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

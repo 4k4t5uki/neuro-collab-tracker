@@ -1,0 +1,1920 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//neuro-collab-tracker//Neuro & Evil Collabs//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Neuro & Evil Collabs
+X-WR-CALDESC:Every Neuro-sama & Evil Neuro collab\, past and upcoming.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:5bf25885d84a7fcb@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230206
+DTEND;VALUE=DATE:20230207
+SUMMARY:Neuro-sama × Miyune
+DESCRIPTION:First collab with Miyune\nPartners: Miyune\nStatus: completed\n
+ VOD: https://www.youtube.com/watch?v=SkBUD3_T6jw&t=2s\n(Exact start time u
+ nknown - date only)
+URL:https://www.youtube.com/watch?v=SkBUD3_T6jw&t=2s
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1722d9a189195e67@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230208
+DTEND;VALUE=DATE:20230209
+SUMMARY:Neuro-sama × Camila
+DESCRIPTION:First collab with Camila\nPartners: Camila\nStatus: completed\n
+ VOD: https://www.youtube.com/watch?v=bO6wqY-2Pjw\n(Exact start time unknow
+ n - date only)
+URL:https://www.youtube.com/watch?v=bO6wqY-2Pjw
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40e69d8fb4ef2d5f@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230215
+DTEND;VALUE=DATE:20230216
+SUMMARY:Neuro-sama × CottontailVA
+DESCRIPTION:Neuro collab with CottontailVA\nPartners: CottontailVA\nStatus:
+  completed\nVOD: https://www.youtube.com/watch?v=Y9Rm0vhJbRQ\n(Exact start
+  time unknown - date only)
+URL:https://www.youtube.com/watch?v=Y9Rm0vhJbRQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c4a300af40b1757@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230217
+DTEND;VALUE=DATE:20230218
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Dating show hosted by Filian. She and several others would late
+ r collab with Neuro again.\nPartners: Filian\nStatus: completed\nVOD: http
+ s://www.youtube.com/watch?v=qgl-q0Vufy4\n(Exact start time unknown - date 
+ only)
+URL:https://www.youtube.com/watch?v=qgl-q0Vufy4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f410d7a44ab71da0@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230219
+DTEND;VALUE=DATE:20230220
+SUMMARY:Neuro-sama × Onigiri
+DESCRIPTION:Neuro's first IRL stream\, as Onibro and Evan took her to the s
+ tore to buy ingredients for the food that was cooked later on.\nPartners: 
+ Onigiri\nStatus: completed\nVOD: https://www.youtube.com/watch?v=qgcbM83ru
+ 04\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=qgcbM83ru04
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15b8ee8bf211e6b6@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230224
+DTEND;VALUE=DATE:20230225
+SUMMARY:Neuro-sama × Nihmune
+DESCRIPTION:First collab with Numi\nPartners: Nihmune\nStatus: completed\nV
+ OD: https://www.youtube.com/watch?v=6z1rmZKQ1-Y\n(Exact start time unknown
+  - date only)
+URL:https://www.youtube.com/watch?v=6z1rmZKQ1-Y
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a1feb6cd1810c28a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230227
+DTEND;VALUE=DATE:20230228
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:First Solo collab with Filian\nPartners: Filian\nStatus: comple
+ ted\nVOD: https://www.youtube.com/watch?v=qsoWye4nnm8\n(Exact start time u
+ nknown - date only)
+URL:https://www.youtube.com/watch?v=qsoWye4nnm8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:03a736e0e93cbe1f@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230304
+DTEND;VALUE=DATE:20230305
+SUMMARY:Neuro-sama × Aletta
+DESCRIPTION:Unfortunately\, one of the last activities Aletta would do befo
+ re graduation.\nPartners: Aletta\nStatus: completed\nVOD: https://www.yout
+ ube.com/watch?v=LOJtdBrw1yQ\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=LOJtdBrw1yQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:248a1478e04e880d@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230310
+DTEND;VALUE=DATE:20230311
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Dating advice and dancing stream.\nPartners: Filian\nStatus: co
+ mpleted\nVOD: https://www.youtube.com/watch?v=zGSi1429EqQ\n(Exact start ti
+ me unknown - date only)
+URL:https://www.youtube.com/watch?v=zGSi1429EqQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87720beab6fef435@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230316
+DTEND;VALUE=DATE:20230317
+SUMMARY:Neuro-sama × Camila\, RPR
+DESCRIPTION:Dating show hosted by RPR. Several Vtubers\, including Camila \
+ , Evan and Elly\, try to win Neuro's electric heart.\nPartners: Camila\, R
+ PR\nStatus: completed\nVOD: https://www.youtube.com/watch?v=1mon_2DQ5IQ\n(
+ Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=1mon_2DQ5IQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d2a4b1b77f8741aa@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230323
+DTEND;VALUE=DATE:20230324
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:First onscreen appearance of the whole "Family".\nPartners: Ann
+ y\nStatus: completed\nVOD: https://www.youtube.com/watch?v=H06CQ1GPLQY\n(E
+ xact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=H06CQ1GPLQY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c3fcdbdd0bf6ebf@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230326
+DTEND;VALUE=DATE:20230327
+SUMMARY:Neuro-sama × CodeMiko
+DESCRIPTION:Interview with Code Miko\, which sparked interest from some mai
+ nstream media.\nPartners: CodeMiko\nStatus: completed\nVOD: https://www.yo
+ utube.com/watch?v=vDEVni3jf-Q\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=vDEVni3jf-Q
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14f446177abdd08a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230328
+DTEND;VALUE=DATE:20230329
+SUMMARY:Neuro-sama × Camila\, MOTHERv3
+DESCRIPTION:Roblox-Coop stream featuring MOTHERv3 \, Vedal and Camila . Neu
+ ro was also present\, roleplayed by Camila.\nPartners: Camila\, MOTHERv3\n
+ Status: completed\nVOD: https://www.youtube.com/watch?v=HMGNeovL0K8\n(Exac
+ t start time unknown - date only)
+URL:https://www.youtube.com/watch?v=HMGNeovL0K8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:079b518a22f5477f@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230331
+DTEND;VALUE=DATE:20230401
+SUMMARY:Neuro-sama × Nihmune
+DESCRIPTION:Second collab with Nihmune. Some early signs of Neuro's codebas
+ e problems are present.\nPartners: Nihmune\nStatus: completed\nVOD: https:
+ //www.youtube.com/watch?v=6jHzFzOXK-g\n(Exact start time unknown - date on
+ ly)
+URL:https://www.youtube.com/watch?v=6jHzFzOXK-g
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3d41ec5f63672a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230404
+DTEND;VALUE=DATE:20230405
+SUMMARY:Neuro-sama × MOTHERv3\, Daph\, Miwo
+DESCRIPTION:Gameshow featuring MOTHERv3\, Vedal\, Daph and Miwo . Vedal pla
+ nned to bring the concept back in the future\, but has yet to do so. This 
+ also marks Miwo's and Daph's first appearance.\nPartners: MOTHERv3\, Daph\
+ , Miwo\nStatus: completed\nVOD: https://www.youtube.com/watch?v=acgRo4Hgam
+ 8\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=acgRo4Hgam8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e662a22dc92ac19@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230406
+DTEND;VALUE=DATE:20230407
+SUMMARY:Neuro-sama × Lia
+DESCRIPTION:First collab with a major Vtuber agency\, Phase Connect.\nPartn
+ ers: Lia\nStatus: completed\nVOD: https://www.youtube.com/watch?v=LPGbZQ5M
+ PcM\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=LPGbZQ5MPcM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3b953037e2c619@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230408
+DTEND;VALUE=DATE:20230409
+SUMMARY:Neuro-sama × Miyune
+DESCRIPTION:Chatting following Miyune's re-debut.\nPartners: Miyune\nStatus
+ : completed\nVOD: https://www.youtube.com/watch?v=Fl5IfsP-6E0\n(Exact star
+ t time unknown - date only)
+URL:https://www.youtube.com/watch?v=Fl5IfsP-6E0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e27e961e37cbe19c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230415
+DTEND;VALUE=DATE:20230416
+SUMMARY:Neuro-sama × Kiara
+DESCRIPTION:First collab with the Hololive agency.\nPartners: Kiara\nStatus
+ : completed\nVOD: https://www.youtube.com/watch?v=SunQzY64okQ\n(Exact star
+ t time unknown - date only)
+URL:https://www.youtube.com/watch?v=SunQzY64okQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e338da51ddf3099a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230418
+DTEND;VALUE=DATE:20230419
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:First collab with Anny that doesn't include Vedal. Neuro's V2 m
+ odel is being drawn up.\nPartners: Anny\nStatus: completed\nVOD: https://w
+ ww.youtube.com/watch?v=-0nm5LbfYhg\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=-0nm5LbfYhg
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94cf8f92172a2894@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230419
+DTEND;VALUE=DATE:20230420
+SUMMARY:Neuro-sama × Mizkif
+DESCRIPTION:Neuro's appearance on Mizkif's popular gameshow "Para-Social"\,
+  featuring several Vtubers as well as human streamers.\nPartners: Mizkif\n
+ Status: completed\nVOD: https://www.youtube.com/watch?v=kpI5gydhBwY\n(Exac
+ t start time unknown - date only)
+URL:https://www.youtube.com/watch?v=kpI5gydhBwY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:edade98cdc87eb43@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230421
+DTEND;VALUE=DATE:20230422
+SUMMARY:Neuro-sama × Shondo
+DESCRIPTION:Neuro collab with Shondo\nPartners: Shondo\nStatus: completed\n
+ VOD: https://www.youtube.com/watch?v=4a8MHlsdq2A\n(Exact start time unknow
+ n - date only)
+URL:https://www.youtube.com/watch?v=4a8MHlsdq2A
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31bcce4c8aabdac5@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230423
+DTEND;VALUE=DATE:20230424
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Roleplaying Stream.\nPartners: Filian\nStatus: completed\nVOD: 
+ https://www.youtube.com/watch?v=YkNJCpgfX0U\n(Exact start time unknown - d
+ ate only)
+URL:https://www.youtube.com/watch?v=YkNJCpgfX0U
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0a1aeb157e562793@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230428
+DTEND;VALUE=DATE:20230429
+SUMMARY:Neuro-sama × Zentreya
+DESCRIPTION:First collab with the VShojo Vtuber agency.\nPartners: Zentreya
+ \nStatus: completed\nVOD: https://www.youtube.com/watch?v=VwopRKiIu88\n(Ex
+ act start time unknown - date only)
+URL:https://www.youtube.com/watch?v=VwopRKiIu88
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1023f11734b4adac@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230507
+DTEND;VALUE=DATE:20230508
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:ETS 2 stream\, this time with Anny in control. Noteable for est
+ ablishing her as "Mom".\nPartners: Anny\nStatus: completed\nVOD: https://w
+ ww.youtube.com/watch?v=-cOygzRSDYI\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=-cOygzRSDYI
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4095bcbeab4eef79@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230519
+DTEND;VALUE=DATE:20230520
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:First VR chat collab. The stream that forced the implementation
+  of the " Schizo Slider".\nPartners: Filian\nStatus: completed\nVOD: https
+ ://www.youtube.com/watch?v=zsCZHEbmbGk\n(Exact start time unknown - date o
+ nly)
+URL:https://www.youtube.com/watch?v=zsCZHEbmbGk
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:239063650d561e67@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230602
+DTEND;VALUE=DATE:20230603
+SUMMARY:Neuro-sama × Shylily
+DESCRIPTION:First Solo-collab with Shylily since the Filian Dating show in 
+ Feburary.\nPartners: Shylily\nStatus: completed\nVOD: https://www.youtube.
+ com/watch?v=KrewAZFiC9U\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=KrewAZFiC9U
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:40fa99383da4fb89@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230607
+DTEND;VALUE=DATE:20230608
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:Second Family stream. Neuro's codebase errors have become acute
+ \, resulting in the rewriting of her codebase shortly after.\nPartners: An
+ ny\nStatus: completed\nVOD: https://www.youtube.com/watch?v=vdDX_os61Tc\n(
+ Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=vdDX_os61Tc
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:35a8a98c0a745dc1@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230721
+DTEND;VALUE=DATE:20230722
+SUMMARY:Evil Neuro × Nihmune
+DESCRIPTION:The first stream of Evil collabing on her own with someone othe
+ r than Neuro.\nPartners: Nihmune\nStatus: completed\nVOD: https://www.yout
+ ube.com/watch?v=jqwVe-CPgiM\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=jqwVe-CPgiM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6881c999d793cb2@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230729
+DTEND;VALUE=DATE:20230730
+SUMMARY:Neuro-sama × Camila\, Anny\, Cabbage
+DESCRIPTION:Second episode of the Gameshow\, featuring Anny\, Camila and Ve
+ dal's moderator and fellow streamer Cabbage\, whom Neuro has been talking 
+ about several times before.\nPartners: Camila\, Anny\, Cabbage\nStatus: co
+ mpleted\nVOD: https://www.youtube.com/watch?v=6edprw1W2p4\n(Exact start ti
+ me unknown - date only)
+URL:https://www.youtube.com/watch?v=6edprw1W2p4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b16c5dbe5bbd11bf@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230804
+DTEND;VALUE=DATE:20230805
+SUMMARY:Evil Neuro × Filian
+DESCRIPTION:Evil collab. Layna Lazar joined the call later on\, marking her
+  first interaction with the twins.\nPartners: Filian\nStatus: completed\nV
+ OD: https://www.youtube.com/watch?v=ZKlhurh-L_o\n(Exact start time unknown
+  - date only)
+URL:https://www.youtube.com/watch?v=ZKlhurh-L_o
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2bb2d6bb39461f2c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230820
+DTEND;VALUE=DATE:20230821
+SUMMARY:Evil Neuro × Zentreya
+DESCRIPTION:Evil and Zen's first collab\, creating tierlists of various thi
+ ngs.\nPartners: Zentreya\nStatus: completed\nVOD: https://www.youtube.com/
+ watch?v=TLVFgarIQoQ\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=TLVFgarIQoQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5598879e95a9552@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230825
+DTEND;VALUE=DATE:20230826
+SUMMARY:Evil Neuro × Nihmune
+DESCRIPTION:Evil and Numi dating again.\nPartners: Nihmune\nStatus: complet
+ ed\nVOD: https://www.youtube.com/watch?v=YTQZrlbhST4\n(Exact start time un
+ known - date only)
+URL:https://www.youtube.com/watch?v=YTQZrlbhST4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:317950c1353a95b2@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230826
+DTEND;VALUE=DATE:20230827
+SUMMARY:Neuro-sama × Snuffy
+DESCRIPTION:First collab with Snuffy\, and as a first\, Neuro is sent on a 
+ Dungeons and Dragons style adventure.\nPartners: Snuffy\nStatus: completed
+ \nVOD: https://www.youtube.com/watch?v=UxuGW6eCulM\n(Exact start time unkn
+ own - date only)
+URL:https://www.youtube.com/watch?v=UxuGW6eCulM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59747c7dcc9b8f99@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230903
+DTEND;VALUE=DATE:20230904
+SUMMARY:Neuro-sama × GX Aura
+DESCRIPTION:First collab with the corporate Vtuber GX Aura. Neuro is taught
+  about british things.\nPartners: GX Aura\nStatus: completed\nVOD: https:/
+ /www.youtube.com/watch?v=CKMGBPFKrfM&t=2934s\n(Exact start time unknown - 
+ date only)
+URL:https://www.youtube.com/watch?v=CKMGBPFKrfM&t=2934s
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ec371bb3744246c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230915
+DTEND;VALUE=DATE:20230916
+SUMMARY:Neuro-sama × Lia
+DESCRIPTION:Lia returns for another collab\, where she tries to teach Neuro
+  about words.\nPartners: Lia\nStatus: completed\nVOD: https://www.youtube.
+ com/watch?v=9s7xSEqgRKQ\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=9s7xSEqgRKQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0f8af941f5a987a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230921
+DTEND;VALUE=DATE:20230922
+SUMMARY:Neuro-sama × Saruei
+DESCRIPTION:First collab with Saruei\, where Neuro tries to apply for a job
+  with various companies Rael pretends to run.\nPartners: Saruei\nStatus: c
+ ompleted\nVOD: https://www.youtube.com/watch?v=T1EU9niYqfA\n(Exact start t
+ ime unknown - date only)
+URL:https://www.youtube.com/watch?v=T1EU9niYqfA
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab4278f2d3758ffe@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20230924
+DTEND;VALUE=DATE:20230925
+SUMMARY:Neuro-sama × Bao The Whale
+DESCRIPTION:First collab with Bao. Neuro and Bao read out chat confessing t
+ heir sins and decide if they go to heaven or hell for them.\nPartners: Bao
+  The Whale\nStatus: completed\nVOD: https://www.youtube.com/watch?v=Y2wA52
+ _3yXk\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=Y2wA52_3yXk
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1f2380621721842@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231004
+DTEND;VALUE=DATE:20231005
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Filian collabs with Neuro again in various\, inter-connected si
+ tuations. Noteable for being the first time Neuro plays Chess on stream\, 
+ beating Filian quite easily.\nPartners: Filian\nStatus: completed\nVOD: ht
+ tps://www.youtube.com/watch?v=AytJy3YY3RU\n(Exact start time unknown - dat
+ e only)
+URL:https://www.youtube.com/watch?v=AytJy3YY3RU
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f4b61b33833b8ce2@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231015
+DTEND;VALUE=DATE:20231016
+SUMMARY:Neuro-sama × Snuffy
+DESCRIPTION:Second collab with Snuffy\, where she and Neuro pretend to go t
+ o the circus.\nPartners: Snuffy\nStatus: completed\nVOD: https://www.youtu
+ be.com/watch?v=DoPy5q7yAC0\n(Exact start time unknown - date only)
+URL:https://www.youtube.com/watch?v=DoPy5q7yAC0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8158a1dc52308bff@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231112
+DTEND;VALUE=DATE:20231113
+SUMMARY:Evil Neuro × Anny
+DESCRIPTION:The long anticipated return of the Family Collab\, and Anny's f
+ irst interaction with Evil Neuro.\nPartners: Anny\nStatus: completed\nVOD:
+  https://www.youtube.com/watch?v=8olfsxovUl0\n(Exact start time unknown - 
+ date only)
+URL:https://www.youtube.com/watch?v=8olfsxovUl0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7dbdc6930c9b6c25@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231116
+DTEND;VALUE=DATE:20231117
+SUMMARY:Neuro-sama × Bao The Whale
+DESCRIPTION:Neuro collab with Bao The Whale\nPartners: Bao The Whale\nStatu
+ s: completed\nVOD: https://youtu.be/DqDeG8eYXV0?si=VxWT8zPN_1i9_AKt\n(Exac
+ t start time unknown - date only)
+URL:https://youtu.be/DqDeG8eYXV0?si=VxWT8zPN_1i9_AKt
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:76784cf312116a35@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231125
+DTEND;VALUE=DATE:20231126
+SUMMARY:Neuro-sama × Sinder
+DESCRIPTION:Neuro collab with Sinder\nPartners: Sinder\nStatus: completed\n
+ VOD: https://youtu.be/aM4YeGKWDGI?si=MWkET0vwXfndI73h\n(Exact start time u
+ nknown - date only)
+URL:https://youtu.be/aM4YeGKWDGI?si=MWkET0vwXfndI73h
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3442e1fcac249416@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231212
+DTEND;VALUE=DATE:20231213
+SUMMARY:Neuro-sama × Onigiri
+DESCRIPTION:Cooking stream with Neuro and OniGiri\nPartners: Onigiri\nStatu
+ s: completed\nVOD: https://youtu.be/HsU2PTjw5NA?si=umS8RekVVRzGFzVa\n(Exac
+ t start time unknown - date only)
+URL:https://youtu.be/HsU2PTjw5NA?si=umS8RekVVRzGFzVa
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d0f1e95fab55b4e@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231220
+DTEND;VALUE=DATE:20231221
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Room review with Neuro\, takes place during the first subathon\
+ , day 4\nPartners: Filian\nStatus: completed\nVOD: https://youtu.be/Rgv3jh
+ 7emOg?si=Zg_UpKfaKUiMgIgD\n(Exact start time unknown - date only)
+URL:https://youtu.be/Rgv3jh7emOg?si=Zg_UpKfaKUiMgIgD
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:84195f4dc5178280@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231227
+DTEND;VALUE=DATE:20231228
+SUMMARY:Neuro-sama × Camila
+DESCRIPTION:Neuro and Camila\, playing just talking and nobody explodes.\nP
+ artners: Camila\nStatus: completed\nVOD: https://youtu.be/ooR16R5bH-I?si=a
+ 8qdkXbn25sZ4mZy\n(Exact start time unknown - date only)
+URL:https://youtu.be/ooR16R5bH-I?si=a8qdkXbn25sZ4mZy
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbfd396397aa25f5@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231229
+DTEND;VALUE=DATE:20231230
+SUMMARY:Neuro-sama × KokoNuts
+DESCRIPTION:Neuro and KokoNuts\, just chatting.\nPartners: KokoNuts\nStatus
+ : completed\nVOD: https://youtu.be/j4LKSbaxOBQ?si=dX8X3P2G0bHPLPss\n(Exact
+  start time unknown - date only)
+URL:https://youtu.be/j4LKSbaxOBQ?si=dX8X3P2G0bHPLPss
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9c299c68b5797ce8@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20231230
+DTEND;VALUE=DATE:20231231
+SUMMARY:Evil Neuro × KokoNuts
+DESCRIPTION:Evil and KokoNuts\, just chatting.\nPartners: KokoNuts\nStatus:
+  completed\nVOD: https://youtu.be/VYeVhDxGOlo?si=aLczmVymG8gWpgLQ\n(Exact 
+ start time unknown - date only)
+URL:https://youtu.be/VYeVhDxGOlo?si=aLczmVymG8gWpgLQ
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adad905ea882231d@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240324
+DTEND;VALUE=DATE:20240325
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Just chatting followed up with Vedal and Filian in chess is pla
+ ying togetheras a team against Neuro. And afterwards playing Keep Talking 
+ and Nobody Explodes where Neuro reads the Manual while Vedal and Filian tr
+ ies to solve the boxes and where both are wearing shock collars.\nPartners
+ : Filian\nStatus: completed\nVOD: https://youtu.be/p9EwBifr11U?si=KjrWZGWB
+ ThQg2SxP\n(Exact start time unknown - date only)
+URL:https://youtu.be/p9EwBifr11U?si=KjrWZGWBThQg2SxP
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:69052181573af047@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240420
+DTEND;VALUE=DATE:20240421
+SUMMARY:Neuro-sama × CerberVT
+DESCRIPTION:Neuro is introduced to Cerber's world by going through classes 
+ in Dog school and successfully becoming a dog.\nPartners: CerberVT\nStatus
+ : completed\nVOD: https://youtu.be/oy5O9pnsYLA\n(Exact start time unknown 
+ - date only)
+URL:https://youtu.be/oy5O9pnsYLA
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78c947cea0f149cf@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240428
+DTEND;VALUE=DATE:20240429
+SUMMARY:Neuro-sama × KokoNuts
+DESCRIPTION:Just Chatting\, where the two of them have some 'girl talk'\, w
+ ith Neuro calling herself an Alpha Male. KokoNuts tries to get Neuro with 
+ 'Have you ever tried up dog'.\nPartners: KokoNuts\nStatus: completed\nVOD:
+  https://youtu.be/f1d-S8mxQRE\n(Exact start time unknown - date only)
+URL:https://youtu.be/f1d-S8mxQRE
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b01e9436f216699@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240523
+DTEND;VALUE=DATE:20240524
+SUMMARY:Neuro-sama × Nihmune
+DESCRIPTION:Neuro gives Numi dating advice\, where of Neuro mostly calls he
+ r desperate and pathetic whilst 'Rizzing' her up.\nPartners: Nihmune\nStat
+ us: completed\nVOD: https://youtu.be/_i3PfaD885U\n(Exact start time unknow
+ n - date only)
+URL:https://youtu.be/_i3PfaD885U
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb3935f15a5fd372@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240623
+DTEND;VALUE=DATE:20240624
+SUMMARY:Neuro-sama × LaynaLazar
+DESCRIPTION:Baking Stream. Neuro get Layna to put dirt in the oven and bake
+  it.\nPartners: LaynaLazar\nStatus: completed\nVOD: https://youtu.be/hRqio
+ 2r7Zv8\n(Exact start time unknown - date only)
+URL:https://youtu.be/hRqio2r7Zv8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21959ec157983570@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240703
+DTEND;VALUE=DATE:20240704
+SUMMARY:Neuro-sama × HannahHyrule
+DESCRIPTION:Just Chatting with an Pirate theme.\nPartners: HannahHyrule\nSt
+ atus: completed\nVOD: https://youtu.be/53qMfA9b_L0\n(Exact start time unkn
+ own - date only)
+URL:https://youtu.be/53qMfA9b_L0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:60e8dfac4c63c62f@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240809
+DTEND;VALUE=DATE:20240810
+SUMMARY:Neuro-sama × MinikoMew
+DESCRIPTION:Neuro and Mini is camping in a forest. They set up camp\, then 
+ goes river fishing and at last returns to camp after dark and roast marshm
+ allows. With a Duet of Porter Robinson's song 'Everything Goes On' to wrap
+  it up.\nPartners: MinikoMew\nStatus: completed\nVOD: https://youtu.be/APJ
+ k2t8XGvM\n(Exact start time unknown - date only)
+URL:https://youtu.be/APJk2t8XGvM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24e264e1dcb2e3bc@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240818
+DTEND;VALUE=DATE:20240819
+SUMMARY:Neuro-sama × Toma
+DESCRIPTION:Just chatting in a school themed hallway. Toma and Neuro shares
+  stories.\nPartners: Toma\nStatus: completed\nVOD: https://youtu.be/7Jyuz9
+ 7HSGA\n(Exact start time unknown - date only)
+URL:https://youtu.be/7Jyuz97HSGA
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd47de321fc7db6d@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240830
+DTEND;VALUE=DATE:20240831
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:Neuro collab with Anny\nPartners: Anny\nStatus: completed\nVOD:
+  https://youtu.be/v4RUlgoPIwg\n(Exact start time unknown - date only)
+URL:https://youtu.be/v4RUlgoPIwg
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:72fee42cc4253492@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240914
+DTEND;VALUE=DATE:20240915
+SUMMARY:Neuro-sama × Toma
+DESCRIPTION:Zoo Stream.\nPartners: Toma\nStatus: completed\nVOD: https://yo
+ utu.be/sMJuZHccCLk\n(Exact start time unknown - date only)
+URL:https://youtu.be/sMJuZHccCLk
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:04168238819f9551@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240915
+DTEND;VALUE=DATE:20240916
+SUMMARY:Evil Neuro × LaynaLazar
+DESCRIPTION:Cooking Stream\nPartners: LaynaLazar\nStatus: completed\nVOD: h
+ ttps://youtu.be/mx2jCf_4Ug0\n(Exact start time unknown - date only)
+URL:https://youtu.be/mx2jCf_4Ug0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:73d9c6c7648593eb@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240920
+DTEND;VALUE=DATE:20240921
+SUMMARY:Neuro-sama × Toma
+DESCRIPTION:Zoo Stream.\nPartners: Toma\nStatus: completed\nVOD: https://yo
+ utu.be/wTd79Ab7X6U\n(Exact start time unknown - date only)
+URL:https://youtu.be/wTd79Ab7X6U
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:29082494e0f39b78@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20240929
+DTEND;VALUE=DATE:20240930
+SUMMARY:Neuro-sama × Lucy Pyre
+DESCRIPTION:Therapy Stream.\nPartners: Lucy Pyre\nStatus: completed\nVOD: h
+ ttps://youtu.be/7MiGTgGUMbk\n(Exact start time unknown - date only)
+URL:https://youtu.be/7MiGTgGUMbk
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e36fa63d8bcd8d9@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241004
+DTEND;VALUE=DATE:20241005
+SUMMARY:Evil Neuro × MinikoMew
+DESCRIPTION:Therapy Stream.\nPartners: MinikoMew\nStatus: completed\nVOD: h
+ ttps://youtu.be/UX6nNXf74A8\n(Exact start time unknown - date only)
+URL:https://youtu.be/UX6nNXf74A8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b03bbb602822cb38@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241013
+DTEND;VALUE=DATE:20241014
+SUMMARY:Neuro & Evil × LaynaLazar
+DESCRIPTION:Cooking stream\, where Layna makes Pizza following Vedal's\, Ne
+ uro's and Evil's instructions.\nPartners: LaynaLazar\nStatus: completed\nV
+ OD: https://youtu.be/pTWjpVB1KzY\n(Exact start time unknown - date only)
+URL:https://youtu.be/pTWjpVB1KzY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:201d114d39ff26b9@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241020
+DTEND;VALUE=DATE:20241021
+SUMMARY:Neuro-sama × Toma
+DESCRIPTION:Aquarium IRL stream.\nPartners: Toma\nStatus: completed\nVOD: h
+ ttps://youtu.be/vlCGg8JSx3U\n(Exact start time unknown - date only)
+URL:https://youtu.be/vlCGg8JSx3U
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f6197e5b9b1154@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241027
+DTEND;VALUE=DATE:20241028
+SUMMARY:Evil Neuro × CerberVT
+DESCRIPTION:Evil and Cerber are travelling together through hell.\nPartners
+ : CerberVT\nStatus: completed\nVOD: https://youtu.be/kmer6E-2Ia4\n(Exact s
+ tart time unknown - date only)
+URL:https://youtu.be/kmer6E-2Ia4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b9e72b546b68280@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241031
+DTEND;VALUE=DATE:20241101
+SUMMARY:Evil Neuro × Camila
+DESCRIPTION:Evil and Camila spends Halloween together doing fun activities 
+ such as prank calls.\nPartners: Camila\nStatus: completed\nVOD: https://yo
+ utu.be/xd3eybXT_4s\n(Exact start time unknown - date only)
+URL:https://youtu.be/xd3eybXT_4s
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1433d5b38701749c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241109
+DTEND;VALUE=DATE:20241110
+SUMMARY:Neuro-sama × Anny\, Camila
+DESCRIPTION:Playing Liar's bar.\nPartners: Anny\, Camila\nStatus: completed
+ \nVOD: https://youtu.be/wDY2uaNPkXc\n(Exact start time unknown - date only
+ )
+URL:https://youtu.be/wDY2uaNPkXc
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:154f4f85f5bf1e18@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241114
+DTEND;VALUE=DATE:20241115
+SUMMARY:Neuro-sama × Nihmune
+DESCRIPTION:Neuro collab with Nihmune\nPartners: Nihmune\nStatus: completed
+ \nVOD: https://youtu.be/dYidoz-xoVE\n(Exact start time unknown - date only
+ )
+URL:https://youtu.be/dYidoz-xoVE
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6c913f15b4209015@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241123
+DTEND;VALUE=DATE:20241124
+SUMMARY:Neuro-sama × LaynaLazar
+DESCRIPTION:Plays Until dawn.\nPartners: LaynaLazar\nStatus: completed\nVOD
+ : https://youtu.be/D-FExV4RG9M\n(Exact start time unknown - date only)
+URL:https://youtu.be/D-FExV4RG9M
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7f4becd7573ffdfb@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Plays Corepunk\, during the later part of the stream.\nPartners
+ : Filian\nStatus: completed\nVOD: https://youtu.be/vSYqdWuKnws\n(Exact sta
+ rt time unknown - date only)
+URL:https://youtu.be/vSYqdWuKnws
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9be7a1c17e5df2e3@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241130
+DTEND;VALUE=DATE:20241201
+SUMMARY:Neuro & Evil × DougDoug
+DESCRIPTION:Neuro and Vedal plays geoguesser against dougdoug and his own c
+ reated AI that uses his chat for information.\nPartners: DougDoug\nStatus:
+  completed\nVOD: https://youtu.be/vSYqdWuKnws\n(Exact start time unknown -
+  date only)
+URL:https://youtu.be/vSYqdWuKnws
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:70384021fba1ac27@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241219
+DTEND;VALUE=DATE:20241220
+SUMMARY:Neuro-sama × MinikoMew
+DESCRIPTION:Playing Minecraft.\nPartners: MinikoMew\nStatus: completed\nVOD
+ : https://youtu.be/PGzJ-uPGOcU\n(Exact start time unknown - date only)
+URL:https://youtu.be/PGzJ-uPGOcU
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ab64813c2553a120@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241220
+DTEND;VALUE=DATE:20241221
+SUMMARY:Neuro-sama × Anny\, CerberVT\, Camila\, LaynaLazar\, Toma\, Miniko
+ Mew
+DESCRIPTION:Minecraft in groups\, being First Vedal\, Neuro and Anny. Then 
+ Vedal\, Neuro and Cerber with Camila not in voice chat. Ending the day wit
+ h Karaoke.\nPartners: Anny\, CerberVT\, Camila\, LaynaLazar\, Toma\, Minik
+ oMew\nStatus: completed\nVOD: https://youtu.be/VRxQcYeJUuI\n(Exact start t
+ ime unknown - date only)
+URL:https://youtu.be/VRxQcYeJUuI
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5618c8d0b4ff0d6@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:Neuro-sama × CerberVT\, Anny
+DESCRIPTION:Playing Minecraft\nPartners: CerberVT\, Anny\nStatus: completed
+ \nVOD: https://youtu.be/s3dOtLvGcZ0\n(Exact start time unknown - date only
+ )
+URL:https://youtu.be/s3dOtLvGcZ0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b5636e725d99355@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241221
+DTEND;VALUE=DATE:20241222
+SUMMARY:Neuro-sama × Toma
+DESCRIPTION:Irl shopping stream.\nPartners: Toma\nStatus: completed\nVOD: h
+ ttps://youtu.be/s3dOtLvGcZ0\n(Exact start time unknown - date only)
+URL:https://youtu.be/s3dOtLvGcZ0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9e75501a432bc9a@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241223
+DTEND;VALUE=DATE:20241224
+SUMMARY:Neuro-sama × Anny\, MinikoMew\, Camila\, CerberVT
+DESCRIPTION:Minecraft\nPartners: Anny\, MinikoMew\, Camila\, CerberVT\nStat
+ us: completed\nVOD: https://youtu.be/6SWTL3geE3A\n(Exact start time unknow
+ n - date only)
+URL:https://youtu.be/6SWTL3geE3A
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0658bf9ef7161275@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241223
+DTEND;VALUE=DATE:20241224
+SUMMARY:Neuro-sama × Filian\, Camila\, CottontailVA\, KokoNuts
+DESCRIPTION:Treasure hunt.\nPartners: Filian\, Camila\, CottontailVA\, Koko
+ Nuts\nStatus: completed\nVOD: https://youtu.be/6SWTL3geE3A\n(Exact start t
+ ime unknown - date only)
+URL:https://youtu.be/6SWTL3geE3A
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c24c7f43d8c49eac@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY:Neuro-sama × Camila
+DESCRIPTION:Minecraft.\nPartners: Camila\nStatus: completed\nVOD: https://y
+ outu.be/9B5v6QoeoQs\n(Exact start time unknown - date only)
+URL:https://youtu.be/9B5v6QoeoQs
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:37fe6ffdee3d99e9@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241224
+DTEND;VALUE=DATE:20241225
+SUMMARY:Neuro-sama × CerberVT
+DESCRIPTION:Minecraft.\nPartners: CerberVT\nStatus: completed\nVOD: https:/
+ /youtu.be/9B5v6QoeoQs\n(Exact start time unknown - date only)
+URL:https://youtu.be/9B5v6QoeoQs
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1c906600990905f@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241225
+DTEND;VALUE=DATE:20241226
+SUMMARY:Neuro-sama × MinikoMew\, Camila\, CerberVT\, LaynaLazar\, Toma
+DESCRIPTION:Minecraft\nPartners: MinikoMew\, Camila\, CerberVT\, LaynaLazar
+ \, Toma\nStatus: completed\nVOD: https://youtu.be/qBHWAYyJmMg\n(Exact star
+ t time unknown - date only)
+URL:https://youtu.be/qBHWAYyJmMg
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33ab1b524fb92c74@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241227
+DTEND;VALUE=DATE:20241228
+SUMMARY:Neuro-sama × CerberVT\, Camila
+DESCRIPTION:Minecraft\nPartners: CerberVT\, Camila\nStatus: completed\nVOD:
+  https://youtu.be/MXmKOWVONts\n(Exact start time unknown - date only)
+URL:https://youtu.be/MXmKOWVONts
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4262f462b75ca52@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241229
+DTEND;VALUE=DATE:20241230
+SUMMARY:Neuro-sama × MinikoMew
+DESCRIPTION:Playing Buckshot.\nPartners: MinikoMew\nStatus: completed\nVOD:
+  https://youtu.be/CgDpgTcBeU0\n(Exact start time unknown - date only)
+URL:https://youtu.be/CgDpgTcBeU0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4266a9bc0b37621e@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20241229
+DTEND;VALUE=DATE:20241230
+SUMMARY:Neuro-sama × Ellie_Minibot
+DESCRIPTION:Just chatting.\nPartners: Ellie_Minibot\nStatus: completed\nVOD
+ : https://youtu.be/CgDpgTcBeU0\n(Exact start time unknown - date only)
+URL:https://youtu.be/CgDpgTcBeU0
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:951789fdb6d4abf3@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20250102
+SUMMARY:Neuro-sama × CerberVT\, LaynaLazar\, MinikoMew
+DESCRIPTION:Playing Buckshot.\nPartners: CerberVT\, LaynaLazar\, MinikoMew\
+ nStatus: completed\nVOD: https://youtu.be/hY-7l07n7HY\n(Exact start time u
+ nknown - date only)
+URL:https://youtu.be/hY-7l07n7HY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6efd020cde008691@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250101
+DTEND;VALUE=DATE:20250102
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:Just chatting\nPartners: Anny\nStatus: completed\nVOD: https://
+ youtu.be/hY-7l07n7HY\n(Exact start time unknown - date only)
+URL:https://youtu.be/hY-7l07n7HY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a15a7249637d54a1@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250102
+DTEND;VALUE=DATE:20250103
+SUMMARY:Neuro & Evil × Camila
+DESCRIPTION:Just chatting\nPartners: Camila\nStatus: completed\nVOD: https:
+ //youtu.be/zECWUft_kGM\n(Exact start time unknown - date only)
+URL:https://youtu.be/zECWUft_kGM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4b89ddb319b72e0@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250102
+DTEND;VALUE=DATE:20250103
+SUMMARY:Neuro-sama × Anny
+DESCRIPTION:Minecraft.\nPartners: Anny\nStatus: completed\nVOD: https://you
+ tu.be/zECWUft_kGM\n(Exact start time unknown - date only)
+URL:https://youtu.be/zECWUft_kGM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d4c84f5ea6fa6e84@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250103
+DTEND;VALUE=DATE:20250104
+SUMMARY:Evil Neuro × CerberVT\, LaynaLazar\, KokoNuts
+DESCRIPTION:Buckshot Roulette.\nPartners: CerberVT\, LaynaLazar\, KokoNuts\
+ nStatus: completed\nVOD: https://youtu.be/mP3PuapFjqc\n(Exact start time u
+ nknown - date only)
+URL:https://youtu.be/mP3PuapFjqc
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a08d67d2ce5c1857@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250103
+DTEND;VALUE=DATE:20250104
+SUMMARY:Neuro & Evil × Camila
+DESCRIPTION:Just chatting / Minecraft.\nPartners: Camila\nStatus: completed
+ \nVOD: https://youtu.be/_ufCgv8Yh6Q\n(Exact start time unknown - date only
+ )
+URL:https://youtu.be/_ufCgv8Yh6Q
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d693a1ec87568ac6@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Evil Neuro × KokoNuts
+DESCRIPTION:Minecraft\nPartners: KokoNuts\nStatus: completed\nVOD: https://
+ youtu.be/aZzeUYKK5WM\n(Exact start time unknown - date only)
+URL:https://youtu.be/aZzeUYKK5WM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:21c1b07e98cb41d8@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250104
+DTEND;VALUE=DATE:20250105
+SUMMARY:Evil Neuro × Toma
+DESCRIPTION:Minecraft\nPartners: Toma\nStatus: completed\nVOD: https://yout
+ u.be/aZzeUYKK5WM\n(Exact start time unknown - date only)
+URL:https://youtu.be/aZzeUYKK5WM
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3b99984498e1a69@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250107
+DTEND;VALUE=DATE:20250108
+SUMMARY:Evil Neuro × KokoNuts\, Camila\, Toma\, LaynaLazar
+DESCRIPTION:Minecraft and then girls sleepover.\nPartners: KokoNuts\, Camil
+ a\, Toma\, LaynaLazar\nStatus: completed\n(Exact start time unknown - date
+  only)
+URL:https://www.twitch.tv/vedal987
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:42439e89b5308f6b@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250111
+DTEND;VALUE=DATE:20250112
+SUMMARY:Neuro & Evil × KokoNuts\, Ellie_Minibot
+DESCRIPTION:Long drive.\nPartners: KokoNuts\, Ellie_Minibot\nStatus: comple
+ ted\nVOD: https://youtu.be/9qQR0otl28s\n(Exact start time unknown - date o
+ nly)
+URL:https://youtu.be/9qQR0otl28s
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:da584e65c455447c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:Neuro & Evil × Toma
+DESCRIPTION:Long drive.\nPartners: Toma\nStatus: completed\nVOD: https://yo
+ utu.be/Bs2bL7FKNiY\n(Exact start time unknown - date only)
+URL:https://youtu.be/Bs2bL7FKNiY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:895d54d7f9517ff9@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:Neuro-sama × Camila\, MinikoMew
+DESCRIPTION:Just chatting.\nPartners: Camila\, MinikoMew\nStatus: completed
+ \nVOD: https://youtu.be/ww4rkBgwGaI\n(Exact start time unknown - date only
+ )
+URL:https://youtu.be/ww4rkBgwGaI
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5350d6697d5daaf5@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250113
+DTEND;VALUE=DATE:20250114
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Just Chatting.\nPartners: Filian\nStatus: completed\nVOD: https
+ ://youtu.be/Bs2bL7FKNiY\n(Exact start time unknown - date only)
+URL:https://youtu.be/Bs2bL7FKNiY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4a0047cd603cbab@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:Neuro & Evil × MinikoMew\, LaynaLazar\, KokoNuts\, Toma\, Camila\,
+  CerberVT
+DESCRIPTION:Girls sleepover\nPartners: MinikoMew\, LaynaLazar\, KokoNuts\, 
+ Toma\, Camila\, CerberVT\nStatus: completed\nVOD: https://youtu.be/RFyb1_e
+ f0-Y\n(Exact start time unknown - date only)
+URL:https://youtu.be/RFyb1_ef0-Y
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55198eae0b7d431e@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250114
+DTEND;VALUE=DATE:20250115
+SUMMARY:Neuro-sama × CerberVT
+DESCRIPTION:Playing Little Misfortune.\nPartners: CerberVT\nStatus: complet
+ ed\nVOD: https://youtu.be/RFyb1_ef0-Y\n(Exact start time unknown - date on
+ ly)
+URL:https://youtu.be/RFyb1_ef0-Y
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ae64d8465eb7e0c@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250115
+DTEND;VALUE=DATE:20250116
+SUMMARY:Neuro & Evil × Nihmune
+DESCRIPTION:Just chatting\nPartners: Nihmune\nStatus: completed\nVOD: https
+ ://youtu.be/3RG3WFdltY4\n(Exact start time unknown - date only)
+URL:https://youtu.be/3RG3WFdltY4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf83de744888dcf5@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250309
+DTEND;VALUE=DATE:20250310
+SUMMARY:Neuro-sama × MageMimi\, MoniiBagel
+DESCRIPTION:Conspiracy Theroies.\nPartners: MageMimi\, MoniiBagel\nStatus: 
+ completed\nVOD: https://youtu.be/9j8h42e8xyU\n(Exact start time unknown - 
+ date only)
+URL:https://youtu.be/9j8h42e8xyU
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b3cc53c54cd58513@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250320
+DTEND;VALUE=DATE:20250321
+SUMMARY:Neuro & Evil × BTMC\, Chrchie
+DESCRIPTION:IRL Dinsey World Stream.\nPartners: BTMC\, Chrchie\nStatus: com
+ pleted\nVOD: https://youtu.be/AjS0DNrzdG8\n(Exact start time unknown - dat
+ e only)
+URL:https://youtu.be/AjS0DNrzdG8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5717fcdbedbec1bb@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250509
+DTEND;VALUE=DATE:20250510
+SUMMARY:Neuro & Evil × Camila\, MichiMochievee
+DESCRIPTION:Neuro & Evil collab with Camila\, MichiMochievee\nPartners: Cam
+ ila\, MichiMochievee\nStatus: completed\nVOD: https://youtu.be/Apwqneq8cPY
+ \n(Exact start time unknown - date only)
+URL:https://youtu.be/Apwqneq8cPY
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7cca5992bdeff8c6@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250525
+DTEND;VALUE=DATE:20250526
+SUMMARY:Neuro-sama × Filian
+DESCRIPTION:Buying stuff on Amazon.\nPartners: Filian\nStatus: completed\nV
+ OD: https://youtu.be/m3SCA0r4mqE\n(Exact start time unknown - date only)
+URL:https://youtu.be/m3SCA0r4mqE
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2e25922693d1b85@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250628
+DTEND;VALUE=DATE:20250629
+SUMMARY:Evil Neuro × Zentreya\, Camila
+DESCRIPTION:Tier list ranking.\nPartners: Zentreya\, Camila\nStatus: comple
+ ted\nVOD: https://youtu.be/oXlSi2AmQ58\n(Exact start time unknown - date o
+ nly)
+URL:https://youtu.be/oXlSi2AmQ58
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Evil Neuro,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc1dc204c99aa132@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20250719
+DTEND;VALUE=DATE:20250720
+SUMMARY:Neuro-sama × Zentreya\, Camila
+DESCRIPTION:Buckshot roulette.\nPartners: Zentreya\, Camila\nStatus: comple
+ ted\nVOD: https://youtu.be/UftAIsW_hos\n(Exact start time unknown - date o
+ nly)
+URL:https://youtu.be/UftAIsW_hos
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cd26b800ae457b6@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20251031
+DTEND;VALUE=DATE:20251101
+SUMMARY:Neuro-sama × LaynaLazar
+DESCRIPTION:Halloween cooking Stream.\nPartners: LaynaLazar\nStatus: comple
+ ted\nVOD: https://youtu.be/lUa_qO_6kv4\n(Exact start time unknown - date o
+ nly)
+URL:https://youtu.be/lUa_qO_6kv4
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:affe4da4a2dd43de@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20251108
+DTEND;VALUE=DATE:20251109
+SUMMARY:Neuro & Evil × Robcdee
+DESCRIPTION:Japan IRL Stream.\nPartners: Robcdee\nStatus: completed\nVOD: h
+ ttps://youtu.be/FK7BD5Ijq8c\n(Exact start time unknown - date only)
+URL:https://youtu.be/FK7BD5Ijq8c
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro & Evil,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0e4845b5bba1eefd@neuro-collab-tracker
+SEQUENCE:98293721
+DTSTAMP:20261226T140201Z
+LAST-MODIFIED:20261226T140201Z
+DTSTART;VALUE=DATE:20251205
+DTEND;VALUE=DATE:20251206
+SUMMARY:Neuro-sama × Filian\, Crelly
+DESCRIPTION:Minecraft Hardcore Marathon Day 1\nPartners: Filian\, Crelly\nS
+ tatus: completed\nVOD: https://youtu.be/sAQKOCidmm8\n(Exact start time unk
+ nown - date only)
+URL:https://youtu.be/sAQKOCidmm8
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0efb049c60daba1f@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261030T190007Z
+DTEND:20261030T220007Z
+SUMMARY:Neuro-sama × Ywuria
+DESCRIPTION:Neuro learns to fish w/ @Ywuria\nPartners: Ywuria\nStatus: comp
+ leted\nVOD: https://www.twitch.tv/videos/2915041783
+URL:https://www.twitch.tv/videos/2915041783
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2540937bc8ad43d4@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261114T204843Z
+DTEND:20261114T234843Z
+SUMMARY:Neuro-sama × AmaLee\, GEEGA\, Matara Kan
+DESCRIPTION:THE RETURN OF UNO!! neuro w/ @amalee @geega @matarakan\nPartner
+ s: AmaLee\, GEEGA\, Matara Kan\nStatus: completed\nVOD: https://www.twitch
+ .tv/videos/2928950273
+URL:https://www.twitch.tv/videos/2928950273
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:713181507ea277b1@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261122T191730Z
+DTEND:20261122T221730Z
+SUMMARY:Neuro-sama × CerberVT
+DESCRIPTION:BOMBANANA! w/ @cerbervt\nPartners: CerberVT\nStatus: completed\
+ nVOD: https://www.twitch.tv/videos/2937617438
+URL:https://www.twitch.tv/videos/2937617438
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b6969ee2eae29b26@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261212T184516Z
+DTEND:20261212T214516Z
+SUMMARY:Neuro-sama × Zentreya\, Crelly\, Kumi
+DESCRIPTION:minecraft ancient city marathon w/ @zentreya @kumi @crelly | !j
+ inglejam\nPartners: Zentreya\, Crelly\, Kumi\nStatus: completed\nVOD: http
+ s://www.twitch.tv/videos/2956855451
+URL:https://www.twitch.tv/videos/2956855451
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:078307d4ebb92c84@neuro-collab-tracker
+SEQUENCE:98299546
+DTSTAMP:20261226T153906Z
+LAST-MODIFIED:20261226T153906Z
+DTSTART:20261213T184541Z
+DTEND:20261213T214541Z
+SUMMARY:Neuro-sama × Zentreya\, Crelly\, Kumi
+DESCRIPTION:minecraft marathon DAY TWO - WITHER w/ @crelly @kumi @zentreya\
+ nPartners: Zentreya\, Crelly\, Kumi\nStatus: completed\nVOD: https://www.t
+ witch.tv/videos/2957867846
+URL:https://www.twitch.tv/videos/2957867846
+LOCATION:https://www.twitch.tv/vedal987
+CATEGORIES:Neuro-sama,Collab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

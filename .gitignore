@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Leftover assets from saving the wiki page in a browser ("Webpage, Complete")
+wiki_cache_files/
+wiki_html_cache_files/

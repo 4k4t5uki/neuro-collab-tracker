@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Neuro &amp; Evil Collab Tracker</title>
+  <meta name="description" content="Live tracker of every Neuro-sama &amp; Evil Neuro collab partner, past and upcoming, with recollaber counts.">
+  <meta name="theme-color" content="#14111c">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="alternate" type="application/rss+xml" title="Neuro &amp; Evil Collabs RSS" href="data/feed.xml">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" width="36" height="36">
+      <div>
+        <h1>Neuro &amp; Evil Collab Tracker</h1>
+        <p class="muted" id="updated">Loading…</p>
+      </div>
+    </div>
+    <div class="actions">
+      <button id="syncBtn" class="btn ghost" hidden title="Fetch latest Twitch schedule, live stream, and VODs now">↻ Sync now</button>
+      <button id="addBtn" class="btn" hidden title="Log an upcoming or past collab (e.g. from Discord schedule)">+ Log collab</button>
+      <button id="notifyBtn" class="btn ghost" title="Desktop notifications while this page is open">🔔 Notify me</button>
+      <div class="menu">
+        <button id="calBtn" class="btn" aria-haspopup="true" aria-expanded="false">📅 Sync &amp; Calendar</button>
+        <div id="calMenu" class="menu-panel" hidden>
+          <p class="menu-title">Calendar (upcoming + last 30 days)</p>
+          <a id="calGoogle" target="_blank" rel="noopener">Subscribe in Google Calendar</a>
+          <a id="calApple">Subscribe in Apple / Outlook / Thunderbird</a>
+          <a id="calOutlook" target="_blank" rel="noopener">Subscribe in Outlook.com</a>
+          <button type="button" id="copyCalUrl" class="menu-action">📋 Copy calendar feed URL (.ics)</button>
+          <a id="calDownload" download="neuro-upcoming.ics">⬇ Download upcoming.ics</a>
+          <p class="menu-title">Full archive &amp; automations</p>
+          <a id="calAllSub">Subscribe to full history (webcal)</a>
+          <a id="calAllDownload" download="neuro-collabs.ics">⬇ Download full collabs.ics</a>
+          <button type="button" id="copyRssUrl" class="menu-action">📋 Copy RSS 2.0 URL (Discord / Slack / n8n)</button>
+          <a id="rssOpen" target="_blank" rel="noopener">Open RSS feed (feed.xml) ↗</a>
+          <p id="calNote" class="menu-note" hidden></p>
+        </div>
+      </div>
+      <button id="installBtn" class="btn accent" hidden>⬇ Install app</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="live-grid" id="liveGrid">
+      <div class="card live-card">
+        <div class="card-head">
+          <h2>Watch live</h2>
+          <span id="liveBadge" class="badge offline">● Checking…</span>
+          <button id="chatToggle" class="btn ghost small">Show chat</button>
+          <button id="playerToggle" class="btn ghost small">Hide player</button>
+        </div>
+        <div id="liveInfo" class="live-info muted"></div>
+        <div id="twitch-embed" class="embed"></div>
+        <p id="embedFallback" class="muted" hidden>
+          The Twitch player can't load here.
+          <a href="https://www.twitch.tv/vedal987" target="_blank" rel="noopener">Watch on twitch.tv/vedal987 ↗</a>
+        </p>
+      </div>
+
+      <div class="side">
+        <div class="card next-card" id="nextCard">
+          <div class="card-head compact">
+            <h2 id="nextTitle">Next collab</h2>
+            <span class="muted small" id="tzNote"></span>
+          </div>
+          <div id="nextBody" class="muted">Checking schedule…</div>
+        </div>
+        <div class="card">
+          <h2>Recollab stats</h2>
+          <div class="stats" id="stats"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="upcomingSection" hidden>
+      <div class="card-head">
+        <h2>Upcoming &amp; live schedule</h2>
+        <span class="muted small" id="upcomingCount"></span>
+      </div>
+      <div id="upcoming" class="list"></div>
+    </section>
+
+    <section class="two-col">
+      <div class="card">
+        <div class="card-head">
+          <h2>Partner leaderboard</h2>
+          <div class="seg" id="lbFilter" role="tablist">
+            <button data-v="all" class="on">All</button>
+            <button data-v="neuro">Neuro</button>
+            <button data-v="evil">Evil</button>
+            <button data-v="rec">Recollabers</button>
+          </div>
+        </div>
+        <div class="search-wrap">
+          <input id="lbSearch" class="search" type="search" placeholder="Search partner or @handle…">
+          <span class="legend muted small"><i class="dot neuro-b"></i>Neuro <i class="dot both-b"></i>Both <i class="dot evil-b"></i>Evil</span>
+        </div>
+        <div class="table-wrap">
+          <table class="table" id="leaderboard">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th data-sort="partner" class="sortable">Partner</th>
+                <th data-sort="total_collabs" class="sortable num active-sort" title="Completed collabs">Total ↓</th>
+                <th data-sort="with_neuro" class="sortable num neuro-t">Neuro</th>
+                <th data-sort="with_evil" class="sortable num evil-t">Evil</th>
+                <th data-sort="first_collab_utc" class="sortable">First</th>
+                <th data-sort="latest_collab_utc" class="sortable">Latest</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card" id="historyCard">
+        <div class="card-head">
+          <h2>Collab history <span id="histCount" class="muted small"></span></h2>
+          <div class="seg" id="histFilter" role="tablist">
+            <button data-v="all" class="on">All</button>
+            <button data-v="Neuro">Neuro</button>
+            <button data-v="Evil">Evil</button>
+            <button data-v="Both">Both</button>
+          </div>
+        </div>
+        <div id="partnerBanner" class="filter-banner" hidden></div>
+        <div class="row">
+          <input id="histSearch" class="search" type="search" placeholder="Search partner or stream title…">
+          <select id="histYear" class="select" aria-label="Filter by year"><option value="">All years</option></select>
+        </div>
+        <div id="history" class="timeline"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="muted small">
+    Sources: Neuro-sama Wiki + Twitch (<code>vedal987</code>).
+    Feeds: <a href="data/upcoming.ics">upcoming.ics</a> · <a href="data/collabs.ics">collabs.ics</a> · <a href="data/feed.xml">RSS</a> · <a href="data/stats.json">stats.json</a> · <a href="data/collabs.json">collabs.json</a> · <a href="data/collabs.csv">collabs.csv</a> · <a href="data/recollabers.csv">recollabers.csv</a>
+  </footer>
+
+  <dialog id="addDialog" class="modal">
+    <form id="addForm" method="dialog">
+      <div class="card-head">
+        <h2>Log collab</h2>
+        <button type="button" id="closeModal" class="btn ghost small">✕</button>
+      </div>
+      <p class="muted small modal-sub">Enter the announced time in your local timezone—it converts to exact UTC automatically and updates calendar feeds.</p>
+      <label class="field">
+        <span>Partner(s) <small class="muted">(comma-separated)</small></span>
+        <input id="fPartners" list="partnerList" required placeholder="e.g. Camila, Crelly">
+        <datalist id="partnerList"></datalist>
+      </label>
+      <div class="field-row">
+        <label class="field">
+          <span>Date &amp; time <small class="muted" id="fTzLabel"></small></span>
+          <input id="fStart" type="datetime-local" required>
+        </label>
+        <label class="field">
+          <span>Twin</span>
+          <select id="fHost" class="select full">
+            <option value="Neuro">Neuro-sama</option>
+            <option value="Evil">Evil Neuro</option>
+            <option value="Both">Neuro &amp; Evil</option>
+          </select>
+        </label>
+      </div>
+      <div class="field-row">
+        <label class="field">
+          <span>Status</span>
+          <select id="fStatus" class="select full">
+            <option value="">Auto (scheduled if future)</option>
+            <option value="scheduled">Scheduled</option>
+            <option value="live">Live now</option>
+            <option value="completed">Completed</option>
+            <option value="cancelled">Cancelled</option>
+          </select>
+        </label>
+        <label class="field check-field">
+          <input id="fDateOnly" type="checkbox">
+          <span>Date only (exact clock time unknown)</span>
+        </label>
+      </div>
+      <label class="field">
+        <span>Title / activity <small class="muted">(optional)</small></span>
+        <input id="fTitle" placeholder="e.g. Cooking collab / Minecraft">
+      </label>
+      <label class="field">
+        <span>VOD URL <small class="muted">(optional)</small></span>
+        <input id="fVod" type="url" placeholder="https://youtu.be/...">
+      </label>
+      <div class="modal-actions">
+        <button type="button" id="cancelModal" class="btn ghost">Cancel</button>
+        <button type="submit" class="btn accent">Save collab</button>
+      </div>
+    </form>
+  </dialog>
+
+  <template id="toastTpl"><div class="toast"></div></template>
+  <script src="app.js" defer></script>
+</body>
+</html>
