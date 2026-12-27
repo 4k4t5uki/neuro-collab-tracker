@@ -52,7 +52,7 @@ jobs:
   # Publishes the dashboard + calendar feeds to GitHub Pages:
   #   https://<user>.github.io/<repo>/                 (live dashboard, installable as an app)
   #   https://<user>.github.io/<repo>/data/upcoming.ics (subscribe in Google/Apple/Outlook Calendar)
-  # Pages must use the "GitHub Actions" source in repo Settings -> Pages.
+  # One-time setup: repo Settings -> Pages -> Source: "GitHub Actions"
   deploy:
     needs: sync
     if: always() && (needs.sync.result == 'success' || needs.sync.result == 'skipped')
@@ -72,9 +72,14 @@ jobs:
           cp -r data _site/data
           touch _site/.nojekyll
 
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      # Succeeds once Settings -> Pages -> Source is set to "GitHub Actions"; skips cleanly until then
+      - id: pages
+        uses: actions/configure-pages@v5
+        continue-on-error: true
+      - if: steps.pages.outcome == 'success'
+        uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - id: deployment
+        if: steps.pages.outcome == 'success'
         uses: actions/deploy-pages@v4

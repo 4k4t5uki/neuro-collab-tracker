@@ -494,43 +494,55 @@ def upsert_stream(
             else (vod_url or existing["vod_url"])
         )
 
-        conn.execute(
-            """
-            UPDATE streams
-            SET twitch_vod_id = COALESCE(?, twitch_vod_id),
-                start_utc = ?,
-                time_precision = ?,
-                status = ?,
-                host = ?,
-                title = ?,
-                vod_url = ?,
-                merged_keys = ?,
-                updated_utc = ?
-            WHERE id = ?
-            """,
-            (
-                twitch_vod_id,
-                final_start,
-                final_precision,
-                final_status,
-                final_host,
-                final_title,
-                final_vod,
-                ",".join(merged) or None,
-                now_utc,
-                stream_id,
-            ),
+        final_vod_id = twitch_vod_id or existing["twitch_vod_id"]
+        final_merged = ",".join(merged) or None
+        added_partner = False
+        for pid in partner_ids:
+            cur = conn.execute(
+                "INSERT OR IGNORE INTO stream_partners (stream_id, partner_id) VALUES (?, ?)",
+                (stream_id, pid),
+            )
+            added_partner = added_partner or cur.rowcount > 0
+
+        new_tuple = (final_vod_id, final_start, final_precision, final_status, final_host, final_title, final_vod, final_merged)
+        old_tuple = (
+            existing["twitch_vod_id"],
+            existing["start_utc"],
+            existing["time_precision"],
+            existing["status"],
+            existing["host"],
+            existing["title"],
+            existing["vod_url"],
+            existing["merged_keys"],
         )
-    else:
-        cur = conn.execute(
-            """
-            INSERT INTO streams
-                (external_key, twitch_vod_id, start_utc, time_precision, status, host, title, vod_url, source, updated_utc)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-            """,
-            (external_key, twitch_vod_id, start_utc, time_precision, status, host, title, vod_url, source, now_utc),
-        )
-        stream_id = cur.lastrowid
+        if new_tuple != old_tuple or added_partner:
+            conn.execute(
+                """
+                UPDATE streams
+                SET twitch_vod_id = ?,
+                    start_utc = ?,
+                    time_precision = ?,
+                    status = ?,
+                    host = ?,
+                    title = ?,
+                    vod_url = ?,
+                    merged_keys = ?,
+                    updated_utc = ?
+                WHERE id = ?
+                """,
+                (*new_tuple, now_utc, stream_id),
+            )
+        return stream_id
+
+    cur = conn.execute(
+        """
+        INSERT INTO streams
+            (external_key, twitch_vod_id, start_utc, time_precision, status, host, title, vod_url, source, updated_utc)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        """,
+        (external_key, twitch_vod_id, start_utc, time_precision, status, host, title, vod_url, source, now_utc),
+    )
+    stream_id = cur.lastrowid
 
     for pid in partner_ids:
         conn.execute(
