@@ -158,19 +158,22 @@ def sync_aliases_from_file(conn: sqlite3.Connection, path: Path = ALIASES_PATH) 
             if clash and clash["canonical_name"] not in curated_names:
                 conn.execute("UPDATE partners SET twitch_handle = NULL WHERE id = ?", (clash["id"],))
 
-        conn.execute(
-            """
-            INSERT INTO partners (canonical_name, twitch_handle, is_internal)
-            VALUES (?, ?, ?)
-            ON CONFLICT(canonical_name) DO UPDATE SET
-                twitch_handle = COALESCE(excluded.twitch_handle, partners.twitch_handle),
-                is_internal = excluded.is_internal
-            """,
-            (canonical, twitch, is_internal),
-        )
-        pid = conn.execute(
-            "SELECT id FROM partners WHERE canonical_name = ?", (canonical,)
-        ).fetchone()["id"]
+        cur_p = conn.execute(
+            "SELECT id, twitch_handle, is_internal FROM partners WHERE canonical_name = ?", (canonical,)
+        ).fetchone()
+        desired_twitch = twitch if twitch is not None else (cur_p["twitch_handle"] if cur_p else None)
+        if not cur_p:
+            pid = conn.execute(
+                "INSERT INTO partners (canonical_name, twitch_handle, is_internal) VALUES (?, ?, ?)",
+                (canonical, desired_twitch, is_internal),
+            ).lastrowid
+        else:
+            pid = cur_p["id"]
+            if cur_p["twitch_handle"] != desired_twitch or cur_p["is_internal"] != is_internal:
+                conn.execute(
+                    "UPDATE partners SET twitch_handle = ?, is_internal = ? WHERE id = ?",
+                    (desired_twitch, is_internal, pid),
+                )
 
         aliases = {canonical.lower(), *(a.strip().lower() for a in entry.get("aliases", []) if a.strip())}
         if twitch:
@@ -182,10 +185,12 @@ def sync_aliases_from_file(conn: sqlite3.Connection, path: Path = ALIASES_PATH) 
             ).fetchone()
             if prev and prev["partner_id"] != pid and prev["canonical_name"] not in curated_names:
                 merge_partner_into(conn, prev["partner_id"], pid)
-            conn.execute(
-                "INSERT OR REPLACE INTO partner_aliases (alias, partner_id) VALUES (?, ?)",
-                (alias, pid),
-            )
+                prev = None
+            if not prev or prev["partner_id"] != pid:
+                conn.execute(
+                    "INSERT OR REPLACE INTO partner_aliases (alias, partner_id) VALUES (?, ?)",
+                    (alias, pid),
+                )
             nk = _norm_key(alias)
             if len(nk) >= 3:
                 norm_to_curated.setdefault(nk, pid)

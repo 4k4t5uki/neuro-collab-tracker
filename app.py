@@ -63,10 +63,10 @@ def detect_public_data_url() -> str | None:
 
 
 def has_unpublished_data() -> bool:
-    """True when collab_tracker.db or data/ differs from remote origin/main."""
+    """True when exported data/ files differ from HEAD or local commits are unpushed."""
     try:
         dirty = subprocess.run(
-            ["git", "status", "--porcelain", "--", "collab_tracker.db", "data/"],
+            ["git", "status", "--porcelain", "--", "data/"],
             cwd=ROOT, capture_output=True, text=True, timeout=5,
         )
         if dirty.stdout.strip():
@@ -165,16 +165,20 @@ class Handler(http.server.SimpleHTTPRequestHandler):
     def do_GET(self):
         clean = self.path.split("?", 1)[0]
         if clean == "/api/capabilities":
+            import sqlite3
             import db
 
             conn = db.get_conn()
-            db.init_db(conn)
-            partners = [
-                r["canonical_name"]
-                for r in conn.execute(
+            try:
+                rows = conn.execute(
                     "SELECT canonical_name FROM partners WHERE is_internal = 0 ORDER BY canonical_name COLLATE NOCASE"
-                )
-            ]
+                ).fetchall()
+            except sqlite3.OperationalError:
+                db.init_db(conn)
+                rows = conn.execute(
+                    "SELECT canonical_name FROM partners WHERE is_internal = 0 ORDER BY canonical_name COLLATE NOCASE"
+                ).fetchall()
+            partners = [r["canonical_name"] for r in rows]
             conn.close()
             has_twitch = bool(os.environ.get("TWITCH_CLIENT_ID") and os.environ.get("TWITCH_CLIENT_SECRET"))
             pub_url = detect_public_data_url()
