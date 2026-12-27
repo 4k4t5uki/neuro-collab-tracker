@@ -13,6 +13,8 @@ const state = {
   collabs: [],
   localApi: false,
   twitchConfigured: false,
+  publicDataUrl: null,
+  unpublishedChanges: false,
   lbFilter: "all",
   lbSort: "total_collabs",
   lbAsc: false,
@@ -76,9 +78,13 @@ async function probeCapabilities() {
     if (!cap.local_api) return;
     state.localApi = true;
     state.twitchConfigured = Boolean(cap.twitch_configured);
+    state.publicDataUrl = cap.public_data_url || null;
+    state.unpublishedChanges = Boolean(cap.unpublished_changes);
     $("#addBtn").hidden = false;
     $("#syncBtn").hidden = !state.twitchConfigured;
+    $("#publishBtn").hidden = !(cap.can_publish && state.unpublishedChanges);
     $("#partnerList").innerHTML = (cap.partners || []).map((p) => `<option value="${esc(p)}">`).join("");
+    if (state.publicDataUrl) applyCalendarLinks(state.publicDataUrl);
   } catch {
     /* Static host (e.g. GitHub Pages): keep read-only mode */
   }
@@ -471,32 +477,64 @@ function updateNotifyBtn() {
 
 /* --------------------------------------------------- calendar & RSS UI */
 
-function setupCalendar() {
-  const base = new URL("data/", location.href);
-  const http = (f) => new URL(f, base).href;
-  const webcal = (f) => http(f).replace(/^https?:/, "webcal:");
-  $("#calGoogle").href = `https://calendar.google.com/calendar/r?cid=${encodeURIComponent(webcal("upcoming.ics"))}`;
-  $("#calApple").href = webcal("upcoming.ics");
-  $("#calOutlook").href = `https://outlook.live.com/calendar/0/addfromweb?url=${encodeURIComponent(http("upcoming.ics"))}&name=${encodeURIComponent("Neuro & Evil Collabs")}`;
-  $("#calDownload").href = http("upcoming.ics");
-  $("#calAllSub").href = webcal("collabs.ics");
-  $("#calAllDownload").href = http("collabs.ics");
-  $("#rssOpen").href = http("feed.xml");
-  $("#copyCalUrl").onclick = () => copyText(http("upcoming.ics"), "calendar feed URL");
-  $("#copyRssUrl").onclick = () => copyText(http("feed.xml"), "RSS feed URL");
+function applyCalendarLinks(publicBaseOverride = null) {
+  const localBase = new URL("data/", location.href);
+  const localHttp = (f) => new URL(f, localBase).href;
 
-  const local = ["localhost", "127.0.0.1", ""].includes(location.hostname) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(location.hostname);
-  if (local) {
-    for (const id of ["#calGoogle", "#calOutlook", "#calApple", "#calAllSub"]) {
+  const isLocalHost = ["localhost", "127.0.0.1", ""].includes(location.hostname) || /^(10|192\.168|172\.(1[6-9]|2\d|3[01]))\./.test(location.hostname);
+  const pubBase = publicBaseOverride ? new URL(publicBaseOverride) : localBase;
+  const hasPublicFeed = !isLocalHost || Boolean(publicBaseOverride);
+
+  const pubHttp = (f) => new URL(f, pubBase).href;
+  const pubWebcal = (f) => pubHttp(f).replace(/^https?:/, "webcal:");
+  const calName = encodeURIComponent("Neuro & Evil Collabs");
+  const encWebcal = encodeURIComponent(pubWebcal("upcoming.ics"));
+
+  // Same-origin links so `<a download>` always downloads cleanly in browsers
+  $("#calDownload").href = localHttp("upcoming.ics");
+  $("#calAllDownload").href = localHttp("collabs.ics");
+  $("#rssOpen").href = localHttp("feed.xml");
+
+  // Copy buttons use public HTTPS feed when available so pasting into Outlook/Google/Discord works from localhost too
+  $("#copyCalUrl").onclick = () => copyText(pubHttp("upcoming.ics"), "calendar feed URL");
+  $("#copyRssUrl").onclick = () => copyText(pubHttp("feed.xml"), "RSS feed URL");
+
+  const cloudLinks = [
+    ["#calGoogle", `https://calendar.google.com/calendar/r?cid=${encWebcal}`],
+    ["#calOutlook", `https://outlook.live.com/owa/?path=/calendar/action/compose&rru=addsubscription&url=${encWebcal}&name=${calName}`],
+    ["#calOutlook365", `https://outlook.office.com/owa/?path=/calendar/action/compose&rru=addsubscription&url=${encWebcal}&name=${calName}`],
+    ["#calApple", pubWebcal("upcoming.ics")],
+    ["#calAllSub", pubWebcal("collabs.ics")],
+  ];
+
+  const note = $("#calNote");
+  if (hasPublicFeed) {
+    for (const [id, url] of cloudLinks) {
+      const a = $(id);
+      a.classList.remove("disabled");
+      a.href = url;
+      a.removeAttribute("title");
+    }
+    if (isLocalHost) {
+      note.hidden = false;
+      note.textContent = `Subscriptions connect to your live GitHub Pages feed (${pubBase.hostname}). After logging a collab locally, click "☁ Publish" to push it online.`;
+    } else {
+      note.hidden = true;
+    }
+  } else {
+    for (const [id] of cloudLinks) {
       const a = $(id);
       a.classList.add("disabled");
       a.removeAttribute("href");
       a.title = "Requires a public HTTPS URL (deploy to GitHub Pages first)";
     }
-    const note = $("#calNote");
     note.hidden = false;
-    note.textContent = "Outlook & Google Calendar fetch feeds from the cloud and can't reach localhost. Use Download (.ics) to import now, or deploy to GitHub Pages for live auto-updating subscriptions.";
+    note.textContent = "Outlook & Google Calendar fetch feeds from the cloud and can't reach localhost. Use Download (.ics) to import now, or deploy to GitHub Pages for live subscriptions.";
   }
+}
+
+function setupCalendar() {
+  applyCalendarLinks(state.publicDataUrl);
 
   const toggleMenu = (open) => {
     $("#calMenu").hidden = !open;
@@ -582,6 +620,7 @@ function setupLocalActions() {
     try {
       const res = await fetch("api/sync", { method: "POST" });
       const out = await res.json();
+      await probeCapabilities();
       await loadData(true);
       toast(out.ok ? "Synced latest Twitch data!" : `Sync failed: ${out.message || res.status}`);
     } catch (err) {
@@ -589,6 +628,23 @@ function setupLocalActions() {
     } finally {
       btn.disabled = false;
       btn.textContent = "↻ Sync now";
+    }
+  });
+
+  $("#publishBtn").addEventListener("click", async () => {
+    const btn = $("#publishBtn");
+    btn.disabled = true;
+    btn.textContent = "☁ Publishing…";
+    try {
+      const res = await fetch("api/publish", { method: "POST" });
+      const out = await res.json();
+      await probeCapabilities();
+      toast(out.ok ? (out.message || "Published to GitHub!") : `Publish failed: ${out.message || res.status}`);
+    } catch (err) {
+      toast(`Publish error: ${err.message}`);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = "☁ Publish";
     }
   });
 }
@@ -670,6 +726,7 @@ function init() {
       const res = await fetch(`api/collabs/${del.dataset.del}`, { method: "DELETE" });
       if (res.ok) {
         toast("Deleted manual collab");
+        await probeCapabilities();
         await loadData(true);
       }
       return;

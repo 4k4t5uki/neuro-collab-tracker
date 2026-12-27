@@ -23,6 +23,7 @@
     </div>
     <div class="actions">
       <button id="syncBtn" class="btn ghost" hidden title="Fetch latest Twitch schedule, live stream, and VODs now">↻ Sync now</button>
+      <button id="publishBtn" class="btn ghost" hidden title="Push local collab updates to GitHub Pages &amp; subscribed calendars">☁ Publish</button>
       <button id="addBtn" class="btn" hidden title="Log an upcoming or past collab (e.g. from Discord schedule)">+ Log collab</button>
       <button id="notifyBtn" class="btn ghost" title="Desktop notifications while this page is open">🔔 Notify me</button>
       <div class="menu">
@@ -30,8 +31,9 @@
         <div id="calMenu" class="menu-panel" hidden>
           <p class="menu-title">Calendar (upcoming + last 30 days)</p>
           <a id="calGoogle" target="_blank" rel="noopener">Subscribe in Google Calendar</a>
-          <a id="calApple">Subscribe in Apple / Outlook / Thunderbird</a>
-          <a id="calOutlook" target="_blank" rel="noopener">Subscribe in Outlook.com</a>
+          <a id="calOutlook" target="_blank" rel="noopener">Subscribe in Outlook.com (Personal)</a>
+          <a id="calOutlook365" target="_blank" rel="noopener">Subscribe in Outlook 365 (Work / School)</a>
+          <a id="calApple">Subscribe in Apple / Desktop Calendar</a>
           <button type="button" id="copyCalUrl" class="menu-action">📋 Copy calendar feed URL (.ics)</button>
           <a id="calDownload" download="neuro-upcoming.ics">⬇ Download upcoming.ics</a>
           <p class="menu-title">Full archive &amp; automations</p>

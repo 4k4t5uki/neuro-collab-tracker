@@ -25,8 +25,14 @@ def utc_now_iso() -> str:
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def normalize_utc(ts: str) -> tuple[datetime, str]:
-    dt = datetime.fromisoformat(ts.strip().replace("Z", "+00:00"))
+def normalize_utc(ts: str | int | float) -> tuple[datetime, str]:
+    if isinstance(ts, (int, float)) or (isinstance(ts, str) and re.fullmatch(r"\d{10,13}(\.\d+)?", ts.strip())):
+        val = float(ts)
+        if val > 1e11:  # milliseconds -> seconds
+            val /= 1000.0
+        dt = datetime.fromtimestamp(val, tz=timezone.utc)
+        return dt, dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    dt = datetime.fromisoformat(str(ts).strip().replace("Z", "+00:00"))
     if dt.tzinfo is None:
         dt = dt.replace(tzinfo=timezone.utc)
     else:

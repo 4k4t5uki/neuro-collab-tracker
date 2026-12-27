@@ -43,6 +43,79 @@ def load_dotenv(path: Path = ROOT / ".env") -> None:
         os.environ.setdefault(key.strip(), val.strip().strip('"').strip("'"))
 
 
+def detect_public_data_url() -> str | None:
+    """Return the public GitHub Pages `data/` URL if configured or detectable from git origin."""
+    override = os.environ.get("PUBLIC_DATA_URL", "").strip()
+    if override:
+        return override.rstrip("/") + "/"
+    try:
+        proc = subprocess.run(
+            ["git", "config", "--get", "remote.origin.url"], cwd=ROOT, capture_output=True, text=True, timeout=5
+        )
+        remote = proc.stdout.strip()
+        m = re.search(r"github\.com[:/]([^/]+)/([^/.]+?)(?:\.git)?$", remote)
+        if m:
+            owner, repo = m.group(1), m.group(2)
+            return f"https://{owner}.github.io/{repo}/data/"
+    except Exception:
+        pass
+    return None
+
+
+def has_unpublished_data() -> bool:
+    """True when collab_tracker.db or data/ differs from remote origin/main."""
+    try:
+        dirty = subprocess.run(
+            ["git", "status", "--porcelain", "--", "collab_tracker.db", "data/"],
+            cwd=ROOT, capture_output=True, text=True, timeout=5,
+        )
+        if dirty.stdout.strip():
+            return True
+        ahead = subprocess.run(
+            ["git", "rev-list", "--count", "@{u}..HEAD"], cwd=ROOT, capture_output=True, text=True, timeout=5
+        )
+        return ahead.returncode == 0 and int(ahead.stdout.strip() or "0") > 0
+    except Exception:
+        return False
+
+
+def publish_to_github() -> dict:
+    """Checkpoint DB, commit collab_tracker.db + data/, pull --rebase, and push to origin."""
+    with sync_lock:
+        try:
+            import db
+
+            conn = db.get_conn()
+            try:
+                conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+            except Exception:
+                pass
+            conn.close()
+
+            subprocess.run(["git", "add", "collab_tracker.db", "data/"], cwd=ROOT, check=True, timeout=15)
+            staged = subprocess.run(["git", "diff", "--staged", "--quiet"], cwd=ROOT, timeout=10)
+            if staged.returncode != 0:
+                subprocess.run(
+                    ["git", "commit", "-m", "chore: update collab tracker data"],
+                    cwd=ROOT, check=True, capture_output=True, text=True, timeout=20,
+                )
+            pull = subprocess.run(
+                ["git", "pull", "--rebase", "origin", "main"],
+                cwd=ROOT, capture_output=True, text=True, timeout=45,
+            )
+            if pull.returncode != 0:
+                return {"ok": False, "message": (pull.stderr or pull.stdout).strip()[:240]}
+            push = subprocess.run(
+                ["git", "push", "origin", "main"],
+                cwd=ROOT, capture_output=True, text=True, timeout=45,
+            )
+            if push.returncode != 0:
+                return {"ok": False, "message": (push.stderr or push.stdout).strip()[:240]}
+            return {"ok": True, "message": "Published to GitHub Pages & calendar feeds!"}
+        except Exception as exc:
+            return {"ok": False, "message": str(exc)}
+
+
 def trigger_sync() -> dict:
     with sync_lock:
         sync_state["syncing"] = True
@@ -104,11 +177,15 @@ class Handler(http.server.SimpleHTTPRequestHandler):
             ]
             conn.close()
             has_twitch = bool(os.environ.get("TWITCH_CLIENT_ID") and os.environ.get("TWITCH_CLIENT_SECRET"))
+            pub_url = detect_public_data_url()
             return self._send_json(
                 200,
                 {
                     "local_api": True,
                     "twitch_configured": has_twitch or bool(os.environ.get("CUSTOM_SCHEDULE_URL")),
+                    "public_data_url": pub_url,
+                    "can_publish": bool(pub_url),
+                    "unpublished_changes": has_unpublished_data() if pub_url else False,
                     "partners": partners,
                     **sync_state,
                 },
@@ -119,6 +196,10 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         clean = self.path.split("?", 1)[0]
         if clean == "/api/sync":
             res = trigger_sync()
+            return self._send_json(200 if res["ok"] else 500, res)
+
+        if clean == "/api/publish":
+            res = publish_to_github()
             return self._send_json(200 if res["ok"] else 500, res)
 
         if clean == "/api/collabs":

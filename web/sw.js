@@ -1,5 +1,5 @@
 // Network-first with offline cache fallback so UI & data updates appear immediately while still working offline.
-const CACHE = "neuro-collabs-v2";
+const CACHE = "neuro-collabs-v3";
 const SHELL = ["./", "index.html", "style.css", "app.js", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 
 self.addEventListener("install", (e) => {

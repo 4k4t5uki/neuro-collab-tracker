@@ -1,6 +1,7 @@
 import os
 import re
-from datetime import datetime, timezone
+import sys
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -25,6 +26,7 @@ from db import (
     get_conn,
     init_db,
     normalize_utc,
+    resolve_partner,
     upsert_stream,
     utc_now_iso,
 )
@@ -71,15 +73,15 @@ def format_webhook_body(url: str, message: str, payload: dict | None = None, *, 
     """Build a native payload for Discord, Slack, or generic automation webhooks (n8n / Zapier / Home Assistant)."""
     low = url.lower()
     if "discord.com/api/webhooks" in low or "discordapp.com/api/webhooks" in low:
-        body: dict = {"content": message}
+        body: dict = {"content": message[:2000]}
         if payload and "host" in payload:
             embed: dict = {
-                "title": payload.get("title") or "Collab Update",
+                "title": (payload.get("title") or "Collab Update")[:256],
                 "color": HOST_COLORS.get(payload.get("host", "Neuro"), 0x7CD4FF),
                 "fields": [
-                    {"name": "Host", "value": payload.get("host", "Neuro"), "inline": True},
-                    {"name": "Partners", "value": payload.get("partners") or "TBA", "inline": True},
-                    {"name": "Status", "value": payload.get("status", ""), "inline": True},
+                    {"name": "Host", "value": str(payload.get("host") or "Neuro")[:1024], "inline": True},
+                    {"name": "Partners", "value": str(payload.get("partners") or "TBA")[:1024], "inline": True},
+                    {"name": "Status", "value": str(payload.get("status") or "scheduled")[:1024], "inline": True},
                 ],
             }
             if payload.get("start_utc"):
@@ -95,14 +97,19 @@ def format_webhook_body(url: str, message: str, payload: dict | None = None, *, 
     return {"event": event, "content": message, "text": message, "data": payload or {}}
 
 
-def send_alert(message: str, payload: dict | None = None, *, event: str = "alert") -> None:
+def send_alert(message: str, payload: dict | None = None, *, event: str = "alert") -> bool:
     if not WEBHOOK_URL:
-        return
+        return False
     body = format_webhook_body(WEBHOOK_URL, message, payload, event=event)
     try:
-        http.post(WEBHOOK_URL, json=body, timeout=15)
+        resp = http.post(WEBHOOK_URL, json=body, timeout=15)
+        if not resp.ok:
+            print(f"Webhook alert failed: HTTP {resp.status_code} — {resp.text[:200]}")
+            return False
+        return True
     except requests.RequestException as exc:
         print(f"Webhook alert failed: {exc}")
+        return False
 
 
 def match_collab(conn, title: str, unknown_handles: set[str]) -> list[int] | None:
@@ -150,11 +157,13 @@ def sync_twitch(conn) -> list[str]:
     broadcaster_id = get_broadcaster_id(headers, TWITCH_CHANNEL)
     unknown_handles: set[str] = set()
 
-    # 1. Upcoming Twitch Schedule (all pages, exact planned UTC start time)
+    # 1. Upcoming Twitch Schedule (stop past 60 days so infinite recurring weekly slots don't waste API calls)
+    sched_horizon = (datetime.now(timezone.utc) + timedelta(days=60)).strftime("%Y-%m-%dT%H:%M:%SZ")
     for page in twitch_pages(
         "https://api.twitch.tv/helix/schedule", headers, {"broadcaster_id": broadcaster_id, "first": 25}, max_pages=4
     ):
-        for seg in (page.get("data") or {}).get("segments") or []:
+        segs = (page.get("data") or {}).get("segments") or []
+        for seg in segs:
             title = seg.get("title") or ""
             partner_ids = match_collab(conn, title, unknown_handles)
             if partner_ids is None:
@@ -170,6 +179,8 @@ def sync_twitch(conn) -> list[str]:
                 source="twitch_schedule",
                 partner_ids=partner_ids,
             )
+        if not segs or (segs[-1].get("start_time") or "") > sched_horizon:
+            break
 
     # 2. Currently Live Stream (captures exact start time & live title tags)
     live_stream_ids: set[str] = set()
@@ -261,16 +272,26 @@ def sync_custom_schedule(conn) -> list[str]:
     for item in items:
         title = item.get("title") or item.get("name") or item.get("description") or ""
         start_raw = item.get("start_utc") or item.get("start_time") or item.get("timestamp")
-        if not start_raw:
+        if start_raw is None or start_raw == "":
             continue
-        partner_ids = match_collab(conn, title, unknown_handles)
-        if partner_ids is None:
+
+        explicit_partners = item.get("partners") or item.get("guests") or item.get("collab_with") or []
+        if isinstance(explicit_partners, str):
+            explicit_partners = [p for p in re.split(r"[,&/]", explicit_partners) if p.strip()]
+        explicit_ids = [
+            pid for name in explicit_partners if (pid := resolve_partner(conn, str(name), create_if_missing=True))
+        ]
+        matched_ids = match_collab(conn, title, unknown_handles)
+        if matched_ids is None and not explicit_ids:
             continue
-        dt, start_utc = normalize_utc(str(start_raw))
+        partner_ids = sorted({*(matched_ids or []), *explicit_ids})
+
+        dt, start_utc = normalize_utc(start_raw)
         raw_status = str(item.get("status") or "").lower()
         status = status_map.get(raw_status, "scheduled")
         item_id = item.get("id") or start_utc
-        precision = "date_only" if len(str(start_raw).strip()) <= 10 else "exact"
+        is_date_only = isinstance(start_raw, str) and len(start_raw.strip()) <= 10 and not start_raw.strip().isdigit()
+        precision = "date_only" if is_date_only else "exact"
         upsert_stream(
             conn,
             external_key=f"custom_sched:{item_id}",
@@ -375,4 +396,13 @@ def main() -> None:
 
 
 if __name__ == "__main__":
+    if "--test-webhook" in sys.argv:
+        if not WEBHOOK_URL:
+            raise SystemExit("WEBHOOK_URL is empty. Set it in .env first.")
+        ok = send_alert(
+            "✅ **Neuro Collab Tracker webhook test** — notifications are connected!",
+            {"host": "Both", "partners": "Neuro & Evil", "status": "test", "title": "Webhook Connectivity Test"},
+            event="webhook_test",
+        )
+        raise SystemExit(0 if ok else 1)
     main()
